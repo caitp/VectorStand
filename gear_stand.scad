@@ -22,24 +22,25 @@ include <Round-Anything/MinkowskiRound.scad>;
 $fn = 250;
 
 /**
- * VECTOR DIMENSIONS:
+ * This variant has been adjusted for the Fred's Lab Manatee synthesizer
+ * https://fredslab.net/en/manatee-module.php
  *
- * Official case specs (from https://beetlecrab.audio/vector/)
- * Length: 290mm (Longest side)
- * Width: 180mm
- * Height: 50mm
+ * Official case specs (from https://fredslab.net/documents/manatee-reference-v1.1.27.10.26-en.pdf)
+ * Length: 267mm (Longest side)
+ * Width: 140mm
+ * Height: 60mm (without knobs)
  *
- * Distance from the inside of the rubber feet to the edge of the case: ~29mm
- * Distance from the nearest bolt to the rubber feet to the edge of the case: ~67mm
- * Thus, distance between the bolt to the rubber feet: 38mm (39mm has been verified to fit, with slack
- * so the 39 or 67 are off a bit)
+ * There are roughly 8+3/8" between the rubber feet (as described below).
+ * I measured the depth/width at around 5+3/8", or a little under 140mm, but maybe
+ * 140mm would have been a safer choice.
+ * Either way, it will probably work just fine.
  */
 
 /* Gear geometry: */
-gear_length = 290; // Case length, mm.
+gear_length = 212.725; // 8+3/8 inches between the rubber feet
 gear_width = 180; // Case width, mm.
 gear_height = 50; // Case height, mm.
-gear_size = 177; // Nominal gear dimension along the sloped support, mm.
+gear_size = 136.525; // 5+3/8 inches front to back Nominal gear dimension along the sloped support, mm. Although... 140mm per the official specs?
 gear_depth = 12; // Inset of the gear seating surface to help keep it from sliding, mm.
 
 /* Stand geometry: */
@@ -49,7 +50,7 @@ angle = 28;
 radius = 0;
 
 /* Optional features */
-have_brace = false;
+have_brace = true;
 
 /* Bottom rubber feet parameters
    MPN: 3M SJ5012 (7000001884): */
