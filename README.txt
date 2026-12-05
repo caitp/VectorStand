@@ -1,5 +1,7 @@
 This is a simple parametric synthesizer stand. It was originally designed for the Vector synthesizer (https://www.vectorsynth.com) but can be used for any other gear after changing the parameters.
 
+This specific branch (Manatee) is preset for the Fred's Lab Manatee (https://fredslab.net/en/manatee-module.php), a nice little super-compact digital synth module.
+
 The stand consists of two identical parts. When printed wide enough with the proposed rubber feet, the two parts are pressed down by the weight of the instrument so it does not need any connection between the parts as seen in similar designs (threaded rods etc.).
 
 Components used for one part (two needed in total):
